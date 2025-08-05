@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --all-text-color: #ffffff;
+    --all-bg-color: #1a1a1a;
+}
+
+/* Global dark theme */
+body {
+  background-color: var(--all-bg-color) !important;
+  color: var(--all-text-color) !important;
+}
+
+/* Ensure ALL text is white - comprehensive selectors */
+*,
+*::before,
+*::after {
+  color: var(--all-text-color) !important;
+}
+
+/* Specific text color overrides */
+h1, h2, h3, h4, h5, h6,
+p, span, div, label, button, a,
+.text-gray-900, .text-gray-800, .text-gray-700, .text-gray-600, .text-gray-500, .text-gray-400, .text-gray-300, .text-gray-200, .text-gray-100,
+.text-black, .text-slate-900, .text-slate-800, .text-slate-700, .text-slate-600, .text-slate-500, .text-slate-400, .text-slate-300, .text-slate-200, .text-slate-100 {
+  color: var(--all-text-color) !important;
+}
+
+/* Override any background colors to be black */
+.bg-white,
+.bg-gray-50,
+.bg-gray-100,
+.bg-gray-200
+{
+    background-color: var(--all-bg-color) !important;
+  }
+
+.bg-slate-50
+{
+    background-color: var(--all-bg-color) !important;
+  }
+.bg-slate-100
+{
+    background-color: var(--all-bg-color)!important;
+  }
+.bg-slate-200 {
+  background-color: var(--all-bg-color)!important;
+}
+
+/* Ensure form inputs and other elements have proper contrast */
+input, textarea, select, option {
+  background-color: var(--all-bg-color) !important;
+  color: var(--all-text-color)!important;
+  border-color: white !important;
+}
+
+/* Navigation and card backgrounds */
+nav, .bg-white, .bg-gray-50, .bg-gray-100 {
+  background-color: var(--all-bg-color) !important;
+  border-color: white !important;
+}
+
+/* Button text colors */
+button, .btn, .button {
+  color: var(--all-text-color) !important;
+}
+
+/* Link colors */
+a, a:hover, a:focus, a:visited {
+  color: var(--all-text-color) !important;
+}
+
+/* Placeholder text */
+::placeholder {
+  color: var(--all-text-color) !important;
+}

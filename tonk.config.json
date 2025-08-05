@@ -1,0 +1,9 @@
+{
+  "name": "day1",
+  "plan": {
+    "platform": "react",
+    "projectName": "day1",
+    "description": "an app to allow friends to collaborate on blog posts + inspire eachother "
+  },
+  "template": "react"
+}
